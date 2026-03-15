@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Trust Me</title>
+</head>
+
+<body style="background:black;color:white;text-align:center;margin-top:200px;font-family:Arial;">
+
+<button onclick="start()" style="font-size:30px;padding:20px;">Trust me</button>
+
+<p id="loading" style="display:none;font-size:30px;">Loading...</p>
+
+<video id="vid" width="600" style="display:none;">
+<source src="video.mp4" type="video/mp4">
+</video>
+
+<script>
+
+function start(){
+
+document.querySelector("button").style.display="none";
+
+document.getElementById("loading").style.display="block";
+
+setTimeout(function(){
+
+document.getElementById("loading").style.display="none";
+
+let v=document.getElementById("vid");
+
+v.style.display="block";
+
+v.play();
+
+},3000);
+
+}
+
+</script>
+
+</body>
+</html>
